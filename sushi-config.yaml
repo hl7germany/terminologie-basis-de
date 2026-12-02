@@ -9,7 +9,7 @@ name: TerminologieBasisDE
 # title: Example Title
 # description: Example Implementation Guide for getting started with SUSHI
 status: active # draft | active | retired | unknown
-version: 1.0.0-alpha1
+version: 2.0.0-alpha1
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2025+
 releaseLabel: ci-build
@@ -81,29 +81,29 @@ parameters:
     - http://fhir.de/ValueSet/dkgev/EntlassungsgrundErsteUndZweiteStelle
     - http://fhir.de/ValueSet/dkgev/Fachabteilungsschluessel
     - http://fhir.de/ValueSet/dkgev/Fachabteilungsschluessel-erweitert
-    - http://fhir.de/ValueSet/dkgev/anlage-6-vorsatzworte
-    - http://fhir.de/ValueSet/dkgev/anlage-7-namenszusaetze
-    - http://fhir.de/ValueSet/dkgev/anlage-8-laenderkennzeichen
     - urn:iso:std:iso:3166-2:de
-    - http://fhir.de/CodeSystem/bfarm/alpha-id
     - http://fhir.de/CodeSystem/deuev/anlage-6-vorsatzworte
     - http://fhir.de/CodeSystem/deuev/anlage-7-namenszusaetze
     - http://fhir.de/CodeSystem/deuev/anlage-8-laenderkennzeichen
-    - http://fhir.de/CodeSystem/bfarm/atc
     - http://fhir.de/CodeSystem/arge-ik/klassifikation
-    - http://fhir.de/CodeSystem/bfarm/ops
-    - http://fhir.de/CodeSystem/ifa/pzn
     - http://fhir.de/CodeSystem/abdata/wg14
-    - http://fhir.de/CodeSystem/bfarm/icd-10-gm
     - http://fhir.de/ValueSet/arge-ik/klassifikation
     - http://fhir.de/ValueSet/dgkev/Aufnahmeanlass
-    - http://fhir.de/ValueSet/bfarm/atc
     - http://fhir.de/ValueSet/iso/bundeslaender
-    - http://fhir.de/ValueSet/bfarm/ops
-    - http://fhir.de/ValueSet/bfarm/icd-10-gm
-    - http://fhir.de/ValueSet/bfarm/alpha-id
-    - http://fhir.de/ValueSet/ifa/pzn
     - http://fhir.de/ValueSet/abdata/wg14
+    - http://fhir.de/CodeSystem/kontaktart-de
+    - http://fhir.de/CodeSystem/gkv/RuhenderLeistungsanspruchGKV
+    - http://fhir.de/CodeSystem/pkv/Versichertenart
+    - http://fhir.de/CodeSystem/common-meta-tag-de
+    - http://fhir.de/CodeSystem/merkzeichen-de
+    - http://fhir.de/ConceptMap/OPS-SNOMED-Category
+    - http://fhir.de/ValueSet/gkv/RuhenderLeistungsanspruchGKV
+    - http://fhir.de/ValueSet/gender-other-de
+    - http://fhir.de/ValueSet/VitalSignDE_Body_Height_Loinc
+    - http://fhir.de/ValueSet/pkv/Versichertenart
+    - http://fhir.de/ValueSet/VitalSignDE_Body_Length_UCUM
+    - http://fhir.de/ValueSet/VitalSignDE_Body_Weigth_UCUM
+    - http://fhir.de/ValueSet/versicherungsart-de-basis
 
 
 #   excludettl: true

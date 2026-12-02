@@ -1,15 +1,16 @@
 CodeSystem: Merkzeichen
-Id: merkzeichen-de
+Id: cs-merkzeichen-de
 Title: "Deutsche Merkzeichen auf dem Behindertenausweis"
-Description: "Deutsche Merkzeichen, wie sie auf dem Behindertenausweis verwendet werden"
+Description: "Dieses CodeSystem enthält die in Deutschland auf Schwerbehindertenausweisen verwendeten Merkzeichen. Es dient der standardisierten Abbildung behinderungsbezogener Nachteilsausgleiche und Berechtigungen."
+* insert Meta
 * ^meta.profile = $shareablecodesystem
 * ^url = "http://fhir.de/CodeSystem/merkzeichen-de"
-* ^experimental = false
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.276.0.76.5.528"
 * ^content = #complete
 * ^caseSensitive = true
 * ^valueSet = "http://fhir.de/ValueSet/merkzeichen-de"
+* ^copyright = "Die Merkzeichen beruhen auf gesetzlichen bzw. untergesetzlichen Vorgaben des deutschen Sozialrechts."
 * #G "erhebliche Gehbehinderung" "erhebliche Gehbehinderung"
 * #aG "außergewöhnliche Gehbehinderung" "außergewöhnliche Gehbehinderung"
 * #H "Hilflosigkeit" "Hilflosigkeit"

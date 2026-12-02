@@ -1,9 +1,9 @@
 CodeSystem: VersicherungsartDeBasis
 Id: versicherungsart-de-basis
 Title: "VersicherungsartDeBasis"
-Description: "Art der Versicherung bzw. des Kostenträgers."
+Description: "Dieses CodeSystem beschreibt in Deutschland gebräuchliche Versicherungsarten beziehungsweise Kostenträgerkontexte. Es dient der administrativen Einordnung des Finanzierungshintergrunds einer Versorgung."
+* insert Meta
 * ^meta.profile = $shareablecodesystem
-* ^experimental = false
 * ^copyright = "HL7 Deutschland e.V."
 * ^caseSensitive = true
 * ^content = #complete
