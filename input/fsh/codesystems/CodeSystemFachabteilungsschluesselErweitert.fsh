@@ -1,10 +1,10 @@
 CodeSystem: CodeSystemFachabteilungsschluesselErweitert
 Id: Fachabteilungsschluessel-erweitert
 Title: "Fachabteilungsschluessel Erweitert"
-Description: "Fachabteilungen gemäß Anhang 1 der BPflV in der am 31.12.2003 geltenden Fassung inkl. Spezialisierungen"
+Description: "Dieses CodeSystem bildet die Fachabteilungsschlüssel gemäß Anhang 1 BPflV in der am 31.12.2003 geltenden Fassung einschließlich Spezialisierungen ab. Es dient einer feineren fachlichen Differenzierung von Krankenhausabteilungen als der Basisschlüssel."
+* insert Meta
 * ^meta.profile = $shareablecodesystem
 * ^url = "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel-erweitert"
-* ^experimental = false
 * ^copyright = "HL7 Deutschland e.V."
 * ^caseSensitive = false
 // ^valueSet sollte nicht gesetzt werden, das es sich hier um ein CodeSytem mit ^content = #fragment handelt

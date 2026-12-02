@@ -1,6 +1,6 @@
 {
    "package-id" : "de.fhir.terminologie-basis",
-   "version" : "1.0.0-alpha1",
+   "version" : "2.0.0-alpha1",
    "path" : "http://ig.fhir.de/igs/terminologie-basis-de",
    "mode" : "milestone",
    "status" : "release",

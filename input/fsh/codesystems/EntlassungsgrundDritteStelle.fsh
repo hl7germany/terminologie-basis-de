@@ -1,10 +1,10 @@
 CodeSystem: EntlassungsgrundDritteStelle
 Id: EntlassungsgrundDritteStelle
 Title: "EntlassungsgrundDritteStelle"
-Description: "Entlassungs-/Verlegungsgrund (3. Stelle), Datenübermittlung nach § 301 Abs. 3 SGB V"
+Description: "Dieses CodeSystem enthält die dritte Stelle des Entlassungs- oder Verlegungsgrundes nach § 301 Abs. 3 SGB V. Es dient der ergänzenden fachlichen Differenzierung des Entlassungsergebnisses."
+* insert Meta
 * ^meta.profile = $shareablecodesystem
 * ^url = "http://fhir.de/CodeSystem/dkgev/EntlassungsgrundDritteStelle"
-* ^experimental = false
 * ^copyright = "HL7 Deutschland e.V."
 * ^caseSensitive = false
 * ^valueSet = "http://fhir.de/ValueSet/dkgev/EntlassungsgrundDritteStelle"

@@ -1,8 +1,8 @@
-Instance: OPS-SNOMED-Category
+Instance: ConceptMap-OPS-SNOMED-Category-Mapping
 InstanceOf: ConceptMap
 Usage: #definition
-* status = #active
-* experimental = false
+* insert Meta-Instance
+* url = "http://fhir.de/ConceptMap/OPS-SNOMED-Category"
 * name = "ConceptMapOPS_SNOMED_Category_Mapping"
 * title = "ConceptMap - OPS_SNOMED-Category-Mapping"
 * copyright = "HL7 Deutschland e.V."
