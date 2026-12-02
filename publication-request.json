@@ -1,14 +1,10 @@
 {
    "package-id" : "de.fhir.terminologie-basis",
    "version" : "2.0.0-alpha1",
-   "path" : "http://ig.fhir.de/igs/terminologie-basis-de",
+   "path" : "http://ig.fhir.de/igs/terminologie-basis-de/2.0.0-alpha1",
    "mode" : "milestone",
    "status" : "release",
    "sequence" : "Releases",
-   "desc" : "Initial release of extracted FHIR Terminology resources from de.basisprofile.r4 for Germany.",
-   "first" : true,
-   "title" : "Basis Terminologie Ressourcen fuer Deutschland",
-   "ci-build" : "https://build.fhir.org/ig/hl7germany/terminologie-basis-de",
-   "category" : "Terminology",
-   "introduction" : "German Terminology Resources published by HL7 Deutschland."
+   "desc" : "Neu extrahiert aus dem aktuellen Stand von de.basisprofil.r4 als Vorbereitung auf die Basisprofile 2.0.0: CodeSystems, ValueSets, ConceptMap, NamingSystems und das Profil NamingsystemDeBasis. Übersetzungs-Supplements sind nicht mehr enthalten, sie liegen in de.hl7.terminology.translation.r4.",
+   "first" : false
 }
